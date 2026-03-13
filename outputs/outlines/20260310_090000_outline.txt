@@ -1,0 +1,88 @@
+SEO / AEO / GEO OUTLINE
+Generated : 2026-03-10 09:00:00
+Model     : claude-sonnet-4-6
+Stage     : 2 of 3
+Topic     : How AI content workflows improve SEO publishing for small businesses
+=============================================================================
+
+WORKING TITLE
+How AI Content Workflows Improve SEO, AEO, and GEO for Small Businesses
+
+META DESCRIPTION
+Discover how small businesses can use AI content workflows to publish SEO
+content faster, earn featured snippets, and get cited by AI-powered search
+engines — without sacrificing quality. (158 characters)
+
+H1: How AI Content Workflows Improve SEO Publishing for Small Businesses
+
+---
+
+H2: What Is an AI Content Workflow? [AEO – snippet: paragraph]
+  H3: The 3-stage process: research → outline → draft → human edit
+  H3: Where AI handles the heavy lifting vs. where humans lead
+  SNIPPET TARGET: Paragraph snippet
+  TRIGGER QUESTION: What is an AI content workflow?
+
+H2: Why Small Businesses Need a Smarter Content Process [SEO]
+  H3: The content volume problem (52 posts/year vs. limited budget)
+  H3: What it actually costs to produce content without AI
+  GEO ANCHOR: Include freelance rate benchmark — cost per article with source type
+
+H2: Step-by-Step: Building Your AI Content Workflow [AEO – snippet: numbered list]
+  H3: Step 1 — Define your topic and confirm keyword intent
+  H3: Step 2 — Use AI to generate a structured research brief
+  H3: Step 3 — Build an SEO/AEO/GEO-structured outline
+  H3: Step 4 — Draft with AI, refine with expertise
+  H3: Step 5 — Optimise for AEO and GEO before publishing
+  H3: Step 6 — Publish, track, and iterate
+  SNIPPET TARGET: Numbered list snippet
+  TRIGGER QUESTION: How do I set up an AI content workflow?
+
+H2: Optimising AI Content for AEO and GEO [GEO – citable]
+  H3: What AEO means for small business content (snippets, PAA, voice search)
+  H3: What GEO means and why AI Overviews change the traffic equation
+  H3: Structural techniques that serve both AEO and GEO
+  GEO ANCHOR: Cite a data point on AI Overview prevalence or click-share impact
+
+H2: The Right Tool Stack [SEO]
+  H3: AI writing assistants (Claude, ChatGPT)
+  H3: SEO research tools (Ahrefs, Semrush, SurferSEO)
+  H3: AEO/GEO tools (AlsoAsked, Perplexity, Google Search Console)
+
+H2: What AI Cannot Replace [SEO / GEO – citable]
+  H3: Brand voice and lived experience
+  H3: E-E-A-T signals: expertise, authority, trust
+  H3: Fact-checking and source attribution for GEO credibility
+  GEO ANCHOR: Reference Google Search Central's stated position on AI content quality
+
+H2: Common Mistakes to Avoid [AEO – PAA]
+  H3: Publishing AI drafts without editorial review
+  H3: Ignoring AEO structure (buried answers, no snippet bait)
+  H3: Missing GEO signals (vague claims, unattributed statistics)
+
+H2: Frequently Asked Questions [AEO – PAA / FAQ schema]
+  Q: Can AI-generated content rank on Google?
+  Q: How much time does an AI content workflow actually save?
+  Q: What is GEO and why does it matter for small business content?
+  Q: How do I optimise AI content for featured snippets?
+  Q: Is AI content safe from Google AI Overview exclusions?
+  Q: Do I need technical skills to set up an AI content workflow?
+
+---
+
+FEATURED SNIPPET TARGETS
+1. "What Is an AI Content Workflow?" — paragraph snippet
+   Trigger: "what is an ai content workflow"
+2. "Step-by-Step: Building Your AI Content Workflow" — numbered list snippet
+   Trigger: "how to set up ai content workflow"
+3. FAQ: "What is GEO..." — paragraph snippet
+   Trigger: "what is generative engine optimization"
+
+GEO ANCHORS
+1. Freelance rate benchmark: cost-per-article comparison (cite market rate report)
+2. AI Overview prevalence: statistic on share of queries showing AI Overviews
+3. Google content policy: cite Google Search Central on AI-generated content
+
+CTA RECOMMENDATION
+Primary CTA:  "Download the AI Content Workflow Checklist (SEO + AEO + GEO)" — lead magnet
+Secondary CTA: Internal link to a related post on featured snippet optimisation

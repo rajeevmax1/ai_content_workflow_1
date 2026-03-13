@@ -1,0 +1,84 @@
+RESEARCH BRIEF
+Generated : 2026-03-10 09:00:00
+Model     : claude-sonnet-4-6
+Stage     : 1 of 3
+Topic     : How AI content workflows improve SEO publishing for small businesses
+=============================================================================
+
+SEARCH INTENT
+Informational with commercial investigation undertones. Users want to understand
+both the "how" and the "why" before committing to tools or a new process. They
+are likely comparing this approach against hiring a freelancer or continuing to
+write manually. A secondary commercial intent exists for users evaluating
+specific AI tools to integrate into their stack.
+
+TARGET AUDIENCE
+- Small business owners (1–20 employees) managing their own marketing
+- In-house marketing generalists who wear multiple hats
+- Freelance content managers working with SMB clients
+- Bootstrapped founders producing content without a dedicated team
+
+KEY SUBTOPICS
+1. What an end-to-end AI content workflow looks like (research → outline → draft → edit)
+2. How AI accelerates each production stage and what it costs
+3. AEO: structuring content for featured snippets, PAA boxes, and voice search
+4. GEO: making content citation-worthy for AI-powered search engines
+5. Where human editing remains essential (E-E-A-T, brand voice, fact-checking)
+6. Tool stack options: Claude, ChatGPT, SurferSEO, Ahrefs, AlsoAsked
+7. Common pitfalls: over-reliance, thin content, missing GEO signals
+
+QUESTIONS USERS MAY ASK
+- Can AI write SEO content that actually ranks?
+- How much editing does AI-generated content need?
+- What's the best AI writing tool for a small business?
+- How do I set up an AI content workflow without technical skills?
+- Is AI content safe from Google penalties and AI Overview exclusions?
+- What is GEO and why does it matter for small business content?
+- How do I optimise AI content for featured snippets?
+
+AEO OPPORTUNITIES
+1. Featured snippet (paragraph): "What is an AI content workflow?" — a concise
+   40–50 word definition is a strong candidate for a paragraph snippet. The
+   answer should define the workflow stages and the human-AI division of labour
+   without requiring surrounding context.
+
+2. Featured snippet (numbered list): "How to set up an AI content workflow" —
+   a clear numbered step list (5–7 steps) matches the list-snippet format
+   Google favours for how-to queries.
+
+3. Voice search target: "Is AI content safe from Google penalties?" — this
+   question has a direct yes/no answer with necessary nuance. A 45-word spoken
+   response should lead with the reassuring answer and immediately qualify with
+   the condition (edited, accurate, E-E-A-T-compliant content).
+
+GEO SIGNALS
+1. Cost comparison claim: A specific dollar figure comparing AI workflow cost
+   per article vs. freelance rates would be highly citable. Source type needed:
+   freelance market rate benchmark (e.g. Upwork or Contently pricing data).
+
+2. Time savings claim: A concrete "X hours saved per article" statistic is the
+   type of verifiable, specific data that AI engines extract and attribute.
+   Needs a named source or original framing backed by methodology.
+
+3. Google's AI content policy: A clear, accurate statement citing Google Search
+   Central on AI-generated content would make this a reliable GEO reference
+   source — the kind of factual anchor that AI Overview systems favour.
+
+SUGGESTED ARTICLE ANGLE
+"The Practical Small Business Guide to AI Content Workflows (SEO + AEO + GEO)"
+— focus on actionable setup steps and real time/cost savings. Address the
+Google quality question directly, and cover AEO and GEO structure explicitly,
+since most competing articles still ignore generative search optimisation.
+
+PRIMARY KEYWORD
+ai content workflow for small businesses
+
+RELATED KEYWORDS
+- AI SEO content writing
+- answer engine optimization for small business
+- GEO content strategy
+- automated content workflow
+- small business content strategy
+- AI writing tools for SEO
+- how to optimise content for AI Overviews
+- content production workflow

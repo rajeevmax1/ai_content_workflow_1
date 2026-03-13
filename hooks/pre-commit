@@ -1,0 +1,60 @@
+#!/bin/sh
+#
+# hooks/pre-commit
+#
+# Blocks commits that contain real API keys or .env files with credentials.
+# Scans only the lines being added in the staged diff — not the full file.
+#
+# Install (copy — run once after cloning):
+#   cp hooks/pre-commit .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit
+#
+# Install (symlink — auto-updates when the hook changes in the repo):
+#   ln -s ../../hooks/pre-commit .git/hooks/pre-commit
+#
+# To extend: add patterns for new services to CREDENTIAL_PATTERNS below.
+
+# ---------------------------------------------------------------------------
+# Credential patterns — extend this list when adding new API integrations.
+# ---------------------------------------------------------------------------
+CREDENTIAL_PATTERNS='sk-ant-[A-Za-z0-9_-]{10,}'
+
+# ---------------------------------------------------------------------------
+# .env files that must never be committed (belt-and-suspenders on top of
+# .gitignore — catches cases where .gitignore is misconfigured or bypassed).
+# ---------------------------------------------------------------------------
+BLOCKED_ENV_FILES='.env .env.local .env.production .env.development .env.staging'
+
+STAGED=$(git diff --cached --name-only --diff-filter=ACM 2>/dev/null)
+[ -z "$STAGED" ] && exit 0
+
+FAILED=0
+
+for FILE in $STAGED; do
+
+    # Block known .env variants from being committed at all
+    for BLOCKED in $BLOCKED_ENV_FILES; do
+        if [ "$FILE" = "$BLOCKED" ]; then
+            echo "[pre-commit] Blocked env file: $FILE"
+            echo "             Add it to .gitignore and run: git rm --cached $FILE"
+            FAILED=1
+        fi
+    done
+
+    # Scan added lines in the staged diff for credential patterns
+    if git diff --cached -- "$FILE" | grep -E '^\+' | grep -qE "$CREDENTIAL_PATTERNS"; then
+        echo "[pre-commit] Possible credential detected in: $FILE"
+        FAILED=1
+    fi
+
+done
+
+if [ "$FAILED" -eq 1 ]; then
+    echo ""
+    echo "Commit blocked. Remove credentials before committing."
+    echo "To bypass (only if certain this is a false positive):"
+    echo "  git commit --no-verify"
+    echo ""
+    exit 1
+fi
+
+exit 0

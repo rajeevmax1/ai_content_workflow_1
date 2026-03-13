@@ -1,0 +1,35 @@
+{
+  "default": "blog_post",
+  "types": {
+    "blog_post": {
+      "label": "Blog Post",
+      "description": "Long-form article optimised for SEO, AEO, and GEO",
+      "prompts": {
+        "research": "blog_post/research_prompt.md",
+        "outline": "blog_post/outline_prompt.md",
+        "draft": "blog_post/draft_prompt.md"
+      },
+      "max_tokens": 2048
+    },
+    "category_page": {
+      "label": "Category Page",
+      "description": "E-commerce or site category landing page targeting commercial intent",
+      "prompts": {
+        "research": "category_page/research_prompt.md",
+        "outline": "category_page/outline_prompt.md",
+        "draft": "category_page/draft_prompt.md"
+      },
+      "max_tokens": 1024
+    },
+    "product_description": {
+      "label": "Product Description",
+      "description": "Short-form product page copy focused on conversion and transactional search",
+      "prompts": {
+        "research": "product_description/research_prompt.md",
+        "outline": "product_description/outline_prompt.md",
+        "draft": "product_description/draft_prompt.md"
+      },
+      "max_tokens": 800
+    }
+  }
+}

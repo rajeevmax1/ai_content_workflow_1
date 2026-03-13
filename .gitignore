@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment — block all .env variants, but keep .env.example tracked
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store

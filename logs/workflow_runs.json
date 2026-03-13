@@ -1,0 +1,19 @@
+[
+  {
+    "timestamp"         : "20260310_090000",
+    "input_file"        : "inputs/sample_input.json",
+    "content_type"      : "blog_post",
+    "keyword"           : "How AI content workflows improve SEO publishing for small businesses",
+    "audience"          : "Small business owners managing their own marketing without a dedicated content team",
+    "tone"              : "professional, practical, jargon-free",
+    "target_word_count" : 1500,
+    "model"             : "claude-sonnet-4-6",
+    "manifest"          : "outputs/manifests/20260310_090000_manifest.json",
+    "files": {
+      "research": "outputs/research/20260310_090000_research.txt",
+      "outline" : "outputs/outlines/20260310_090000_outline.txt",
+      "draft"   : "outputs/drafts/20260310_090000_draft.txt"
+    },
+    "status": "success"
+  }
+]
